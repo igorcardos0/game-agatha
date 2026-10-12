@@ -1,0 +1,112 @@
+@import 'tailwindcss';
+
+/* Fontes self-hosted: SÓ o subset latin (cobre ç ã õ é). Não importar o index.css do fontsource. */
+@font-face {
+  font-family: 'Baloo 2 Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400 800;
+  src: url('@fontsource-variable/baloo-2/files/baloo-2-latin-wght-normal.woff2') format('woff2-variations');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308,
+    U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Nunito Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 1000;
+  src: url('@fontsource-variable/nunito/files/nunito-latin-wght-normal.woff2') format('woff2-variations');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308,
+    U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@theme {
+  /* Tipografia */
+  --font-display: 'Baloo 2 Variable', ui-rounded, system-ui, sans-serif; /* HUD, títulos, rótulos */
+  --font-sans: 'Nunito Variable', ui-rounded, system-ui, sans-serif; /* texto corrido */
+
+  /* Céu (valores reais extraídos dos assets/mockup) */
+  --color-ceu-50: #f3f9fe;
+  --color-ceu-100: #e6f4fd;
+  --color-ceu-200: #bfe5fd;
+  --color-ceu-300: #8fd3fd;
+  --color-ceu-400: #70bffd;
+  --color-ceu-500: #4ea5fd;
+  --color-ceu-600: #2e87e7;
+  --color-ceu-700: #1e6fd0;
+  /* Linhas e tintas */
+  --color-card-edge: #0684ea;
+  --color-outline: #4393e4;
+  --color-slot-line: #97c9f5;
+  --color-slot-glyph: #8abdef;
+  --color-ink: #3178cc;
+  --color-ink-strong: #1753a2;
+  --color-navy: #18293b;
+  /* Naipes e acentos */
+  --color-suit-red: #fc375e;
+  --color-suit-orange: #f59d18;
+  --color-heart: #fd6fa6;
+  --color-heart-soft: #fec8e0;
+  --color-alert: #fc647d;
+  --color-star: #fcc85b;
+  --color-star-soft: #feee96;
+  /* Superfícies */
+  --color-cloud: #fbfcf9;
+  --color-bar: #f0f8fe;
+  --color-divider: #d7d7e8;
+
+  /* Forma e profundidade */
+  --radius-card: 6.5% / 4.8%;
+  --shadow-card: 0 1px 2px rgb(23 83 162 / 0.28), 0 3px 8px rgb(23 83 162 / 0.14);
+  --shadow-lift: 0 10px 22px rgb(23 83 162 / 0.3);
+  --shadow-sheet: 0 -8px 30px rgb(23 83 162 / 0.18);
+
+  /* Movimento (CSS; o resto fica em src/game/anim/transitions.ts) */
+  --ease-mola: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@custom-variant reduced (@media (prefers-reduced-motion: reduce));
+
+:root {
+  color-scheme: light;
+  --sat: max(env(safe-area-inset-top), var(--safe-area-inset-top, 0px));
+  --sab: max(env(safe-area-inset-bottom), var(--safe-area-inset-bottom, 0px));
+  --sal: max(env(safe-area-inset-left), var(--safe-area-inset-left, 0px));
+  --sar: max(env(safe-area-inset-right), var(--safe-area-inset-right, 0px));
+  --veil-k: 1;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  html,
+  body {
+    overscroll-behavior: none;
+  }
+  body {
+    @apply bg-ceu-200 font-sans text-ink-strong antialiased select-none;
+    position: fixed;
+    inset: 0;
+    -webkit-tap-highlight-color: transparent;
+  }
+  button {
+    touch-action: manipulation;
+  }
+  img {
+    -webkit-user-drag: none;
+  }
+}
+
+@utility safe-pt {
+  padding-top: var(--sat);
+}
+@utility safe-pb {
+  padding-bottom: var(--sab);
+}
+@utility card {
+  aspect-ratio: 340 / 458;
+  border-radius: var(--radius-card);
+}

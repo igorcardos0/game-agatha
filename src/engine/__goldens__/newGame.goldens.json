@@ -1,0 +1,160 @@
+{
+  "_comment": "Gerado rodando o JS puro da spec (seção 4), antes da adaptação para TS. NÃO editar à mão.",
+  "dealVersion": 1,
+  "games": {
+    "1": {
+      "stock": [
+        "H13",
+        "H2",
+        "C11",
+        "C12",
+        "D13",
+        "S9",
+        "H3",
+        "D5",
+        "S1",
+        "H10",
+        "D3",
+        "H6",
+        "D8",
+        "D7",
+        "S4",
+        "D6",
+        "S13",
+        "C3",
+        "D1",
+        "S8",
+        "S10",
+        "C1",
+        "H1",
+        "C7"
+      ],
+      "stockFaceUp": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "tableau": [
+        ["D12"],
+        ["S6", "S3"],
+        ["D11", "H7", "C9"],
+        ["H11", "C4", "H12", "H9"],
+        ["S5", "C10", "H4", "D2", "S7"],
+        ["C6", "D10", "S11", "H5", "C13", "H8"],
+        ["S12", "S2", "C8", "C2", "C5", "D9", "D4"]
+      ],
+      "tableauFaceUp": [
+        [true],
+        [false, true],
+        [false, false, true],
+        [false, false, false, true],
+        [false, false, false, false, true],
+        [false, false, false, false, false, true],
+        [false, false, false, false, false, false, true]
+      ]
+    },
+    "482913": {
+      "stock": [
+        "S10",
+        "S8",
+        "S5",
+        "D1",
+        "H10",
+        "C13",
+        "H5",
+        "S13",
+        "D2",
+        "C7",
+        "H1",
+        "S7",
+        "H12",
+        "S9",
+        "C4",
+        "C11",
+        "H4",
+        "H9",
+        "S4",
+        "S12",
+        "D8",
+        "C9",
+        "S3",
+        "H2"
+      ],
+      "stockFaceUp": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "tableau": [
+        ["C5"],
+        ["S11", "H3"],
+        ["H8", "C6", "D10"],
+        ["S2", "D7", "H11", "C3"],
+        ["C8", "C1", "C12", "C2", "H7"],
+        ["D3", "H6", "H13", "D9", "D12", "D5"],
+        ["C10", "D6", "D13", "D11", "S6", "S1", "D4"]
+      ],
+      "tableauFaceUp": [
+        [true],
+        [false, true],
+        [false, false, true],
+        [false, false, false, true],
+        [false, false, false, false, true],
+        [false, false, false, false, false, true],
+        [false, false, false, false, false, false, true]
+      ]
+    }
+  },
+  "mulberry32": {
+    "1": [
+      0.6270739405881613, 0.002735721180215478, 0.5274470399599522, 0.9810509674716741,
+      0.9683778982143849
+    ],
+    "482913": [
+      0.036796912318095565, 0.8229757314547896, 0.6929165113251656, 0.4283378575928509,
+      0.8650462189689279
+    ]
+  }
+}

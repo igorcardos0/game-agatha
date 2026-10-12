@@ -1,0 +1,6 @@
+assets/
+*.png
+*.pdf
+PLANO_DE_DESENVOLVIMENTO.md
+coverage/
+dist/
